@@ -1,0 +1,10 @@
+.form-control#productSearch{
+    height: 40px;        /* total height */
+    font-size: 14px;     /* smaller text */
+    min-height: 40px;
+    
+}
+#rowData img{
+    width: 100%;
+    height: 250px;
+}
